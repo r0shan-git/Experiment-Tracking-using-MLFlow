@@ -1,0 +1,16 @@
+artifact_uri: file:///D:/MLOPS/Experiment-Tracking-using-MLFlow/mlruns/0/d423064581164ae4901a76363eff8380/artifacts
+deleted_time: 1778723586152
+end_time: 1778723363931
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: d423064581164ae4901a76363eff8380
+run_name: enthused-kite-566
+run_uuid: d423064581164ae4901a76363eff8380
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778723363860
+status: 4
+tags: []
+user_id: rosha

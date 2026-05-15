@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/891510035327842590/a52d211d47604078a8169e27b0249a0d/artifacts
+end_time: 1778788579111
+entry_point_name: ''
+experiment_id: '891510035327842590'
+lifecycle_stage: active
+run_id: a52d211d47604078a8169e27b0249a0d
+run_name: aged-penguin-826
+run_uuid: a52d211d47604078a8169e27b0249a0d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778788570061
+status: 3
+tags: []
+user_id: rosha

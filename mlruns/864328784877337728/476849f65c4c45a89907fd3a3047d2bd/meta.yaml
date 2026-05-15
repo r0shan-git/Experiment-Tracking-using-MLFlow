@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/864328784877337728/476849f65c4c45a89907fd3a3047d2bd/artifacts
+end_time: 1778787362674
+entry_point_name: ''
+experiment_id: '864328784877337728'
+lifecycle_stage: active
+run_id: 476849f65c4c45a89907fd3a3047d2bd
+run_name: rumbling-shad-134
+run_uuid: 476849f65c4c45a89907fd3a3047d2bd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778787361628
+status: 3
+tags: []
+user_id: rosha

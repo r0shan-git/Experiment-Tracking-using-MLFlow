@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/MLOPS/Experiment-Tracking-using-MLFlow/mlruns/0/797d3313a1c84f26acf01ae9770f9417/artifacts
+end_time: 1778733833498
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 797d3313a1c84f26acf01ae9770f9417
+run_name: delightful-wren-878
+run_uuid: 797d3313a1c84f26acf01ae9770f9417
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778733832397
+status: 3
+tags: []
+user_id: rosha

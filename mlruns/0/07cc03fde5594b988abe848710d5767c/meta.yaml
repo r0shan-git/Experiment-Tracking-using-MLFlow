@@ -1,0 +1,16 @@
+artifact_uri: file:///D:/MLOPS/Experiment-Tracking-using-MLFlow/mlruns/0/07cc03fde5594b988abe848710d5767c/artifacts
+deleted_time: 1778723586154
+end_time: 1778723410776
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 07cc03fde5594b988abe848710d5767c
+run_name: painted-fowl-361
+run_uuid: 07cc03fde5594b988abe848710d5767c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778723410704
+status: 3
+tags: []
+user_id: rosha

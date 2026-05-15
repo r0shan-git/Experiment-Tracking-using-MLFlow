@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/MLOPS/Experiment-Tracking-using-MLFlow/mlruns/0/5aa3fa8b0dfb4f83b5226e38b0cff58f/artifacts
+end_time: 1778723465975
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 5aa3fa8b0dfb4f83b5226e38b0cff58f
+run_name: adorable-ray-53
+run_uuid: 5aa3fa8b0dfb4f83b5226e38b0cff58f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778723465895
+status: 3
+tags: []
+user_id: rosha

@@ -1,0 +1,16 @@
+artifact_uri: file:///D:/MLOPS/Experiment-Tracking-using-MLFlow/mlruns/0/75c91fa675494c309a69a2b8f3bfb7b6/artifacts
+deleted_time: 1778723586154
+end_time: 1778723285141
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 75c91fa675494c309a69a2b8f3bfb7b6
+run_name: funny-yak-159
+run_uuid: 75c91fa675494c309a69a2b8f3bfb7b6
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778723285110
+status: 4
+tags: []
+user_id: rosha

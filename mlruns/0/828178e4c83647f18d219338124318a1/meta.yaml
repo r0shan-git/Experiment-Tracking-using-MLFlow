@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/MLOPS/Experiment-Tracking-using-MLFlow/mlruns/0/828178e4c83647f18d219338124318a1/artifacts
+end_time: 1778731185557
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 828178e4c83647f18d219338124318a1
+run_name: angry-goose-23
+run_uuid: 828178e4c83647f18d219338124318a1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778731183987
+status: 3
+tags: []
+user_id: rosha

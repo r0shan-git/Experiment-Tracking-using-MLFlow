@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/MLOPS/Experiment-Tracking-using-MLFlow/mlruns/0/0e6ca028ecd1425ebd36d1f9c6191ede/artifacts
+end_time: 1778724542303
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 0e6ca028ecd1425ebd36d1f9c6191ede
+run_name: sincere-croc-316
+run_uuid: 0e6ca028ecd1425ebd36d1f9c6191ede
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778724542242
+status: 3
+tags: []
+user_id: rosha

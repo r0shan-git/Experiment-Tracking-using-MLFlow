@@ -1,0 +1,16 @@
+artifact_uri: file:///D:/MLOPS/Experiment-Tracking-using-MLFlow/mlruns/0/2ca97a400e924c079186348fb525d450/artifacts
+deleted_time: 1778723586158
+end_time: 1778723435761
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 2ca97a400e924c079186348fb525d450
+run_name: puzzled-elk-221
+run_uuid: 2ca97a400e924c079186348fb525d450
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778723435698
+status: 3
+tags: []
+user_id: rosha
